@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Pessoas Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>CRUD de Pessoas</h1>
+        <p>Gerencie suas pessoas de forma simples e moderna</p>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Adicionar / Editar Pessoa</h2>
+            <form id="pessoa-form">
+                <input type="hidden" id="pessoa-id">
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="text" id="sobrenome" placeholder="Sobrenome" required>
+                <div class="buttons">
+                    <button type="submit" class="btn primary">Salvar</button>
+                    <button type="button" id="cancelar-edicao" class="btn secondary">Cancelar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Lista de Pessoas</h2>
+            <div id="pessoas-lista" class="cards">
+                <!-- Pessoas vão aparecer aqui -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CRUD Moderno &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+/* Fonte global */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(90deg, #6a4caf, #182848);
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: -40px auto 50px;
+    padding: 0 20px;
+}
+
+.form-section, .list-section {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #4b6cb7;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+form input {
+    flex: 1 1 200px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+form input:focus {
+    border-color: #4b6cb7;
+    outline: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background-color: #6a4caf;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #4c297a;
+}
+
+.btn.secondary {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn.secondary:hover {
+    background-color: #999;
+}
+
+/* Cards para listar pessoas */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    color: #182848;
+}
+
+.card p {
+    margin: 0 0 15px;
+    color: #555;
+}
+
+.card .card-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.card button.edit {
+    background-color: #6a4caf;
+    color: white;
+}
+
+.card button.edit:hover {
+    background-color: #4c297a;
+}
+
+.card button.delete {
+    background-color: #f44336;
+    color: white;
+}
+
+.card button.delete:hover {
+    background-color: #d32f2f;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
